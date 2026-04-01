@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+
+# generated
+structure.txt
+
+# local convenience links
+.agents
+refs/engineering-os-v1
+refs/agent-harness-kit
+
+# bucket contents are intentionally not tracked by this workspace repo
+active/*
+!active/.gitignore
+!active/.gitkeep
+!active/README.md
+
+archive/*
+!archive/.gitignore
+!archive/.gitkeep
+!archive/README.md
+
+clients/*
+!clients/.gitignore
+!clients/.gitkeep
+!clients/README.md
+
+products/*
+!products/.gitignore
+!products/.gitkeep
+!products/README.md
+
+experiments/*
+!experiments/.gitignore
+!experiments/.gitkeep
+!experiments/README.md
+
+oss/*
+!oss/.gitignore
+!oss/.gitkeep
+!oss/README.md
+
+infra/*
+!infra/.gitignore
+!infra/.gitkeep
+!infra/README.md
+
+tools/*
+!tools/.gitignore
+!tools/.gitkeep
+!tools/README.md
+
+runs/*
+!runs/.gitignore
+!runs/.gitkeep
+!runs/README.md
