@@ -12,9 +12,10 @@ It is **not** the canonical source of engineering standards or agent runtime log
 Owns:
 - workspace-level `AGENTS.md`
 - shared IDE/root context
-- bucket structure like `clients/`, `products/`, `experiments/`, `tools/`, `runs/`
+- bucket structure like `clients/`, `products/`, `experiments/`, `oss/`, `external/`, `infra/`, `tools/`, and `runs/`
 - workspace conventions and routing rules
-- cross-repo reports and migration docs
+- cross-repo reports and workspace architecture docs
+- machine-readable workspace inventory in `catalog/` (`repos.yaml`, `owners.yaml`, `active.yaml`, `repo-commands.yaml`)
 - local helper scripts and bootstrap glue
 
 ### 2. `engineering-os-v1`
@@ -37,9 +38,11 @@ Canonical source for:
 ## Design rules
 
 - The workspace repo provides **context and structure**, not product truth.
-- Each real project under `clients/`, `products/`, `experiments/`, `oss/`, `infra/`, or `tools/` remains its **own git repository**.
+- Each real project under `clients/`, `products/`, `experiments/`, `oss/`, `external/`, `infra/`, or `tools/` remains its own git repository.
+- `oss/` is for open-source repos you may actively fork, patch, or contribute to.
+- `external/` is for upstream/reference clones that are usually **read-only unless a task explicitly requires changes**.
 - Bucket folders are tracked here, but their contents are gitignored by this repo.
-- Standards should live in `engineering-os-v1`.
+- Standards and templates should live in `engineering-os-v1`.
 - Runtime agent assets should live in `agent-harness-kit`.
 
 ## Expected sibling paths
@@ -64,15 +67,16 @@ workspace-os/
   WORKSPACE_CONVENTIONS.md
   .codex/
   docs/
-  migration-inbox/
   scripts/
   refs/
+  catalog/
   active/
   archive/
   clients/
   products/
   experiments/
   oss/
+  external/
   infra/
   tools/
   runs/
@@ -84,7 +88,7 @@ Tracked here:
 - bucket folders themselves
 - bucket `README.md`, `.gitignore`, `.gitkeep`
 - workspace docs, prompts, scripts, root guidance
-- `migration-inbox/` snapshots for legacy material pending consolidation
+- `catalog/repos.yaml` and companion workspace inventory files (`owners.yaml`, `active.yaml`, `repo-commands.yaml`)
 
 Ignored here:
 - actual repo contents inside the buckets
@@ -99,15 +103,19 @@ Ignored here:
 make doctor
 ```
 
-## Migration intent
+## Consolidation status
 
 This repo replaces the old ad-hoc `dev/` root control layer.
 
 - useful execution and standards material from `agent-development-os` should be folded into `engineering-os-v1`
 - harness-specific runtime material should stay in `agent-harness-kit`
 - cross-repo reports belong under `docs/reports/`
-- legacy source material pending review can live under `migration-inbox/`
+- the temporary `migration-inbox/` phase is retired; unresolved legacy material should be consolidated into canonical repos or archived
 
 See:
 - `docs/workspace/TARGET_ARCHITECTURE.md`
 - `docs/workspace/MIGRATION_BLUEPRINT.md`
+- `catalog/repos.yaml`
+- `catalog/owners.yaml`
+- `catalog/active.yaml`
+- `catalog/repo-commands.yaml`

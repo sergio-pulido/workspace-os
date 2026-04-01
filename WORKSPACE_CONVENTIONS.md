@@ -8,6 +8,9 @@ It exists to reduce entropy, not to create ceremony.
 
 ## Root taxonomy
 
+### `catalog/`
+Machine-readable workspace inventory and lightweight metadata.
+
 ### `clients/`
 Client-specific repositories and implementations.
 
@@ -18,7 +21,10 @@ Internal or owned product repositories.
 Short-lived or exploratory work.
 
 ### `oss/`
-Open-source projects and external forks.
+Open-source projects and forks that may be actively patched, contributed to, or used as live targets.
+
+### `external/`
+Reference-only upstream clones, imported samples, and other repos that are primarily for reading, comparison, or extraction.
 
 ### `infra/`
 Infrastructure, automation, deployment, and platform repos.
@@ -28,9 +34,6 @@ Developer tooling and internal utilities.
 
 ### `runs/`
 Ephemeral run outputs, logs, and audit artifacts.
-
-### `migration-inbox/`
-Tracked holding area for legacy docs and source material that still needs to be reorganized into canonical repos.
 
 ### `active/`
 Short, human-maintained pointers for currently active work.
@@ -55,6 +58,11 @@ Each serious repo should ideally contain:
 - `docs/decisions/` for important architecture decisions
 - reproducible install/build/test commands
 
+Reference repos inside `external/` are the exception:
+- they may not follow local conventions
+- they are not assumed to be normal edit targets
+- prefer reading them over modifying them unless the task explicitly says otherwise
+
 ## Bucket ownership rule
 
 This workspace repo tracks the **bucket structure**, not the contents of the child repos.
@@ -69,4 +77,4 @@ That means:
 
 - standards, templates, and scaffolds belong in `engineering-os-v1`
 - agent runtime assets belong in `agent-harness-kit`
-- workspace-only glue belongs here
+- workspace-only glue, inventory, routing, and reports belong here

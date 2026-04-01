@@ -19,6 +19,7 @@ Typical paths:
 - `experiments/<project>`
 - `tools/<repo>`
 - `oss/<repo>`
+- `external/<repo>`
 
 ### Step 2 — Read local context
 Once target is identified, read:
@@ -40,6 +41,11 @@ Do not copy those materials into the target repo unless the task explicitly requ
 
 ### Step 4 — Work locally
 Implementation, verification, and reporting should be scoped to the target repo unless the task explicitly requires coordinated cross-repo work.
+
+For `external/<repo>`:
+- treat it as reference-first
+- avoid edits unless the task explicitly calls for them
+- prefer extracting patterns or documenting findings instead of patching upstream code in place
 
 ### Step 5 — Report target explicitly
 Every substantial task report must begin by naming the target repo.

@@ -36,6 +36,7 @@ The current root mixes several concerns:
 - `products/`
 - `experiments/`
 - `oss/`
+- `external/`
 - `infra/`
 - `tools/`
 - `runs/`
@@ -57,7 +58,7 @@ Owns:
 - workspace adapters like `SESSION_PROMPT.md`, `GEMINI.md`, `ANTIGRAVITY.md`
 - bucket skeletons
 - cross-repo reports
-- migration inbox snapshots for legacy source material
+- workspace catalog metadata
 - local bootstrap scripts
 
 Does not own:
@@ -93,15 +94,16 @@ workspace-os/
   docs/
     reports/
     workspace/
-  migration-inbox/
   refs/
   scripts/
+  catalog/
   active/
   archive/
   clients/
   products/
   experiments/
   oss/
+  external/
   infra/
   tools/
   runs/

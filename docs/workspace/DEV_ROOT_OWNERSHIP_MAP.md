@@ -53,6 +53,7 @@ These remain part of the `workspace-os` structure, but their contents stay untra
 | `products/` | `workspace-os` | keep as tracked shell, ignore contents |
 | `experiments/` | `workspace-os` | keep as tracked shell, ignore contents |
 | `oss/` | `workspace-os` | keep as tracked shell, ignore contents |
+| `external/` | `workspace-os` | keep as tracked shell, ignore contents |
 | `infra/` | `workspace-os` | keep as tracked shell, ignore contents |
 | `tools/` | `workspace-os` | keep as tracked shell, ignore contents except child repos themselves manage their own git |
 | `runs/` | `workspace-os` | keep as tracked shell, ignore contents |

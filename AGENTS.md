@@ -23,6 +23,7 @@ This repo owns:
 - workspace conventions
 - shared ancestor context
 - cross-repo docs and reports
+- workspace catalog and inventory metadata
 
 ### Engineering standards
 `engineering-os-v1` owns:
@@ -53,6 +54,7 @@ Examples:
 - `experiments/<project>`
 - `tools/<repo>`
 - `oss/<repo>`
+- `external/<repo>`
 
 Then read local context in this order:
 1. `<target>/AGENTS.md`

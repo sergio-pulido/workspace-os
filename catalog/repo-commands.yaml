@@ -1,0 +1,33 @@
+version: 1
+updated_at: 2026-04-01
+command_sets:
+  workspace-os:
+    repo: .
+    install: []
+    inspect:
+      - make tree
+      - make structure
+    verify:
+      - make doctor
+    bootstrap:
+      - ./scripts/bootstrap-workspace.sh
+
+  engineering-os-v1:
+    repo: refs/engineering-os-v1
+    inspect:
+      - cd refs/engineering-os-v1 && find docs -maxdepth 2 -type d | sort
+    verify:
+      - cd refs/engineering-os-v1/scaffolds-next/generator && pnpm typecheck
+      - cd refs/engineering-os-v1/scaffolds-next && make verify
+    notes:
+      - Run the smallest relevant subset for standards/scaffold changes.
+
+  agent-harness-kit:
+    repo: refs/agent-harness-kit
+    inspect:
+      - cd refs/agent-harness-kit && find docs -maxdepth 2 -type d | sort
+    operational:
+      - cd refs/agent-harness-kit && make sync-agents
+      - cd refs/agent-harness-kit && make sync-agents-project-only
+    notes:
+      - Runtime and harness commands are Pi-first; see the repo README for slash-command usage.

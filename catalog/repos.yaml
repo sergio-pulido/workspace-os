@@ -1,0 +1,236 @@
+version: 2
+updated_at: 2026-04-01
+maintainer: workspace-os
+owners_ref: catalog/owners.yaml
+active_ref: catalog/active.yaml
+commands_ref: catalog/repo-commands.yaml
+notes:
+  - This is a curated workspace inventory for routing and discovery.
+  - status 'present' means the path exists in the workspace; it does not imply activity, quality, or verification state.
+  - External reference repos are usually read-only unless a task explicitly requires edits.
+  - Runtime-agent assets remain canonical in agent-harness-kit even when engineering or workspace docs reference them.
+
+buckets:
+  - path: clients
+    purpose: client-specific repositories and namespaces
+  - path: products
+    purpose: internal or owned product repositories
+  - path: experiments
+    purpose: exploratory or temporary repositories
+  - path: oss
+    purpose: active open-source repos or forks
+  - path: external
+    purpose: reference-only upstream clones and imported samples
+  - path: infra
+    purpose: infrastructure and platform repositories
+  - path: tools
+    purpose: internal tooling repositories
+  - path: runs
+    purpose: ephemeral outputs and audit artifacts
+  - path: active
+    purpose: lightweight pointers to current work
+  - path: archive
+    purpose: historical workspace material
+
+workspace_repos:
+  - path: .
+    repo_id: workspace-os
+    kind: workspace-shell
+    status: present
+    owner_ref: workspace-shell
+    commands_ref: workspace-os
+    active_focus:
+      - workspace-shell-cleanup
+
+  - path: refs/engineering-os-v1
+    repo_id: engineering-os-v1
+    kind: canonical-reference
+    status: present
+    owner_ref: engineering-canon
+    commands_ref: engineering-os-v1
+    active_focus:
+      - engineering-consolidation
+
+  - path: refs/agent-harness-kit
+    repo_id: agent-harness-kit
+    kind: canonical-reference
+    status: present
+    owner_ref: harness-canon
+    commands_ref: agent-harness-kit
+    active_focus:
+      - harness-separation
+
+namespaces:
+  - path: clients/nectios
+    kind: client-namespace
+    status: present
+    owner_ref: nectios
+
+repos:
+  - path: products/aliasawake
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/alodai
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/areti
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/biocustodia
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/foliomake
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/intent-ecosystem
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/jesiland
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/lifedrawingbarcelona
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/mubland
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/onedevlust
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/opsatelier
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/platform-builder
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/poelia
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/project-analyzer
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/robotanima
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/samplevo
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/thormint
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/tribenture
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/yogirobot
+    kind: product
+    status: present
+    owner_ref: nectios
+  - path: products/youaredev
+    kind: product
+    status: present
+    owner_ref: nectios
+
+  - path: experiments/analysis-lab
+    kind: experiment
+    status: present
+    owner_ref: nectios
+  - path: experiments/bola-de-drac
+    kind: experiment
+    status: present
+    owner_ref: nectios
+  - path: experiments/crunchy-and-swot
+    kind: experiment
+    status: present
+    owner_ref: nectios
+  - path: experiments/ctf-talentarena
+    kind: experiment
+    status: present
+    owner_ref: nectios
+  - path: experiments/examples
+    kind: experiment
+    status: present
+    owner_ref: nectios
+  - path: experiments/hackatons
+    kind: experiment
+    status: present
+    owner_ref: nectios
+  - path: experiments/talent-arena-telco-ai-prompt-engineering
+    kind: experiment
+    status: present
+    owner_ref: nectios
+
+  - path: infra/docker-haproxy-certbot
+    kind: infra
+    status: present
+    owner_ref: nectios
+  - path: infra/hetzner-infra
+    kind: infra
+    status: present
+    owner_ref: nectios
+  - path: infra/homelab-infra
+    kind: infra
+    status: present
+    owner_ref: nectios
+  - path: infra/infra-cooking-room
+    kind: infra
+    status: present
+    owner_ref: nectios
+  - path: infra/stacks
+    kind: infra
+    status: present
+    owner_ref: nectios
+
+  - path: oss/kicanvas
+    kind: oss
+    status: present
+    owner_ref: nectios
+    role: active-oss-or-fork
+  - path: oss/Open_Duck_Mini
+    kind: oss
+    status: present
+    owner_ref: nectios
+    role: active-oss-or-fork
+  - path: oss/symphony
+    kind: oss
+    status: present
+    owner_ref: nectios
+    role: active-oss-or-fork
+  - path: oss/toon
+    kind: oss
+    status: present
+    owner_ref: nectios
+    role: active-oss-or-fork
+
+  - path: external/ai-specs
+    kind: external-reference
+    status: present
+    owner_ref: external-upstream
+    role: read-only-reference
+  - path: external/everything-claude-code
+    kind: external-reference
+    status: present
+    owner_ref: external-upstream
+    role: read-only-reference
+  - path: external/spec-kit
+    kind: external-reference
+    status: present
+    owner_ref: external-upstream
+    role: read-only-reference

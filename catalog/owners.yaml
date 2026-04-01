@@ -1,0 +1,39 @@
+version: 1
+updated_at: 2026-04-01
+owners:
+  - id: nectios
+    kind: person
+    display_name: Nectios
+    notes:
+      - Primary maintainer/operator for the local workspace shell and canonical companion repos in this workspace.
+
+  - id: workspace-shell
+    kind: stewardship-role
+    display_name: Workspace Shell Stewardship
+    primary_contact: nectios
+    responsibilities:
+      - maintain workspace-os structure and routing
+      - keep catalog metadata current
+      - enforce shell-only ownership boundaries
+
+  - id: engineering-canon
+    kind: stewardship-role
+    display_name: Engineering Canon Stewardship
+    primary_contact: nectios
+    responsibilities:
+      - maintain engineering standards and templates in engineering-os-v1
+      - absorb reusable standards and scaffold material from legacy sources
+
+  - id: harness-canon
+    kind: stewardship-role
+    display_name: Agent Harness Stewardship
+    primary_contact: nectios
+    responsibilities:
+      - maintain runtime agent assets in agent-harness-kit
+      - own harness-specific prompts, skills, extensions, and policies
+
+  - id: external-upstream
+    kind: external
+    display_name: Upstream External Maintainers
+    responsibilities:
+      - own reference repos mirrored under external/

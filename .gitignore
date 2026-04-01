@@ -4,6 +4,10 @@
 # generated
 structure.txt
 
+# local legacy directories that are not owned by workspace-os
+standards/
+templates/
+
 # local convenience links
 .agents
 refs/engineering-os-v1
@@ -39,6 +43,11 @@ oss/*
 !oss/.gitignore
 !oss/.gitkeep
 !oss/README.md
+
+external/*
+!external/.gitignore
+!external/.gitkeep
+!external/README.md
 
 infra/*
 !infra/.gitignore

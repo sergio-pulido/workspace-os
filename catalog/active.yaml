@@ -1,0 +1,34 @@
+version: 1
+updated_at: 2026-04-01
+focus_areas:
+  - id: workspace-shell-cleanup
+    title: Workspace shell cleanup and routing hardening
+    status: active
+    owner: workspace-shell
+    repos:
+      - .
+    goals:
+      - keep root thin and agent-agnostic
+      - maintain clear bucket taxonomy
+      - keep catalog inventory current
+
+  - id: engineering-consolidation
+    title: Consolidate reusable standards and starter references into engineering-os-v1
+    status: active
+    owner: engineering-canon
+    repos:
+      - refs/engineering-os-v1
+    goals:
+      - preserve useful legacy standards in canonical provenance locations
+      - normalize reusable starter structures into engineering-owned scaffolds or examples
+      - reduce duplicate authority across the workspace
+
+  - id: harness-separation
+    title: Preserve clean separation between engineering canon and runtime harness canon
+    status: watch
+    owner: harness-canon
+    repos:
+      - refs/agent-harness-kit
+    goals:
+      - keep runtime-only assets out of workspace-os and engineering-os-v1 unless explicitly referenced
+      - migrate harness-specific legacy packs toward agent-harness-kit when needed
