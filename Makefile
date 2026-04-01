@@ -39,6 +39,7 @@ doctor:
 	@test -f "$(ROOT_DIR)/.codex/prompts/workspace-master.md" || (echo "Missing .codex/prompts/workspace-master.md" && exit 1)
 	@test -d "$(ROOT_DIR)/docs/workspace" || (echo "Missing docs/workspace" && exit 1)
 	@test -d "$(ROOT_DIR)/docs/reports" || (echo "Missing docs/reports" && exit 1)
+	@test -d "$(ROOT_DIR)/migration-inbox" || (echo "Missing migration-inbox" && exit 1)
 	@test -d "$(ROOT_DIR)/clients" || (echo "Missing clients" && exit 1)
 	@test -d "$(ROOT_DIR)/products" || (echo "Missing products" && exit 1)
 	@test -d "$(ROOT_DIR)/experiments" || (echo "Missing experiments" && exit 1)

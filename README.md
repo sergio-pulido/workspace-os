@@ -64,6 +64,7 @@ workspace-os/
   WORKSPACE_CONVENTIONS.md
   .codex/
   docs/
+  migration-inbox/
   scripts/
   refs/
   active/
@@ -83,6 +84,7 @@ Tracked here:
 - bucket folders themselves
 - bucket `README.md`, `.gitignore`, `.gitkeep`
 - workspace docs, prompts, scripts, root guidance
+- `migration-inbox/` snapshots for legacy material pending consolidation
 
 Ignored here:
 - actual repo contents inside the buckets
@@ -104,6 +106,7 @@ This repo replaces the old ad-hoc `dev/` root control layer.
 - useful execution and standards material from `agent-development-os` should be folded into `engineering-os-v1`
 - harness-specific runtime material should stay in `agent-harness-kit`
 - cross-repo reports belong under `docs/reports/`
+- legacy source material pending review can live under `migration-inbox/`
 
 See:
 - `docs/workspace/TARGET_ARCHITECTURE.md`

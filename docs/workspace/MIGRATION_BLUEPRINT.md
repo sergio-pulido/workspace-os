@@ -43,6 +43,7 @@ Move from the current mixed `~/nekotori/dev` root into a clean 3-repo system:
 ### Phase 2 — Move workspace-level docs
 - move cross-repo reports from `dev/docs/reports/` into `workspace-os/docs/reports/`
 - move remaining workspace-only root guidance into `workspace-os`
+- create `workspace-os/migration-inbox/` for legacy material pending later consolidation
 - keep old paths temporarily as references until the new root is validated
 
 ### Phase 3 — Consolidate standards

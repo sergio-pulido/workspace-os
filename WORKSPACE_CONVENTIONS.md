@@ -29,6 +29,9 @@ Developer tooling and internal utilities.
 ### `runs/`
 Ephemeral run outputs, logs, and audit artifacts.
 
+### `migration-inbox/`
+Tracked holding area for legacy docs and source material that still needs to be reorganized into canonical repos.
+
 ### `active/`
 Short, human-maintained pointers for currently active work.
 
