@@ -24,7 +24,7 @@ The current root mixes several concerns:
 - `Makefile`
 - workspace `.code-workspace` files
 
-### Canonical repo concerns
+### Historical canonical repo concerns in the old `dev/` root
 - `engineering-os-v1/`
 - `tools/agent-harness-kit/`
 - `tools/agent-development-os/`
@@ -73,6 +73,7 @@ Owns:
 - templates and scaffold blueprints
 - repo and workspace blueprint definitions
 - material merged from `agent-development-os`, `standards/`, and generic `templates/`
+- legacy provenance/reference imports pending normalization into first-class canon
 
 ### `agent-harness-kit`
 Owns:

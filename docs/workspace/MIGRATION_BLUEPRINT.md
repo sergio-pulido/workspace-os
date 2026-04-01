@@ -12,6 +12,13 @@ Move from the current mixed `~/nekotori/dev` root into a clean 3-repo system:
 The temporary `migration-inbox/` phase is complete.
 The current workspace target layout uses direct consolidation plus archive paths instead of a standing inbox bucket.
 
+Completed outcomes in the current workspace:
+- `migration-inbox/` retired from active workspace structure
+- useful standards content relocated into `engineering-os-v1`
+- useful starter structures relocated into `engineering-os-v1` or `agent-harness-kit`
+- reference-only upstream repos split into `external/`
+- workspace inventory formalized under `catalog/`
+
 ## Non-goals
 
 - do not physically move all existing repos in one risky step
@@ -86,9 +93,8 @@ Top-level `dev/docs/` should become workspace-scoped content under `workspace-os
 
 ## Recommended execution order from here
 
-1. validate the new `workspace-os` shell
-2. move `dev/docs/reports/*` into `workspace-os/docs/reports/`
-3. create a source-to-target merge map for `agent-development-os` into `engineering-os-v1`
-4. create a source-to-target merge map for `standards/` into `engineering-os-v1`
-5. normalize stray repos into bucket folders
-6. retire old parallel control files from the ad-hoc `dev/` root once the new workspace is adopted
+1. keep `catalog/` current as repos move or change role
+2. continue promoting `engineering-os-v1/docs/standards/legacy/*` into first-class canonical standards when warranted
+3. normalize legacy scaffold imports into official `engineering-os-v1` scaffolds or `scaffolds-next` assets
+4. normalize stray repos into bucket folders
+5. retire remaining old parallel control files from the ad-hoc `dev/` root once no workflow depends on them

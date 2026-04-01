@@ -6,6 +6,15 @@ PARENT_DIR="$(cd "$ROOT_DIR/.." && pwd)"
 HARNESS_TARGET="$PARENT_DIR/tools/agent-harness-kit"
 ENGINEERING_TARGET="$PARENT_DIR/engineering-os-v1"
 
+# Fallback to already-present local refs when this workspace contains full checkouts
+# instead of symlinks to sibling repositories.
+if [ -d "$ROOT_DIR/refs/engineering-os-v1/.git" ] || [ -f "$ROOT_DIR/refs/engineering-os-v1/README.md" ]; then
+  ENGINEERING_TARGET="$ROOT_DIR/refs/engineering-os-v1"
+fi
+if [ -d "$ROOT_DIR/refs/agent-harness-kit/.git" ] || [ -f "$ROOT_DIR/refs/agent-harness-kit/README.md" ]; then
+  HARNESS_TARGET="$ROOT_DIR/refs/agent-harness-kit"
+fi
+
 link_if_possible() {
   local source_path="$1"
   local link_path="$2"

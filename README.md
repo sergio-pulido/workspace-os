@@ -45,17 +45,18 @@ Canonical source for:
 - Standards and templates should live in `engineering-os-v1`.
 - Runtime agent assets should live in `agent-harness-kit`.
 
-## Expected sibling paths
+## Reference resolution
 
-By default the bootstrap script expects:
+Preferred local references live directly in this workspace:
 
-- `../engineering-os-v1`
-- `../tools/agent-harness-kit`
-
-It can then create local convenience symlinks:
 - `refs/engineering-os-v1`
 - `refs/agent-harness-kit`
 - `.agents`
+
+If those local references are missing, the bootstrap script can try to create them from sibling checkouts such as:
+
+- `../engineering-os-v1`
+- `../tools/agent-harness-kit`
 
 ## Directory layout
 
