@@ -25,8 +25,8 @@ This repo owns:
 - cross-repo docs and reports
 - workspace catalog and inventory metadata
 
-### Engineering standards
-`engineering-os-v1` owns:
+### Delivery canon
+`delivery-foundry` owns:
 - standards
 - templates
 - policies

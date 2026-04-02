@@ -12,12 +12,12 @@ focus_areas:
       - maintain clear bucket taxonomy
       - keep catalog inventory current
 
-  - id: engineering-consolidation
-    title: Consolidate reusable standards and starter references into engineering-os-v1
+  - id: delivery-foundry-consolidation
+    title: Consolidate reusable standards and starter references into delivery-foundry
     status: active
-    owner: engineering-canon
+    owner: delivery-foundry
     repos:
-      - refs/engineering-os-v1
+      - refs/delivery-foundry
     goals:
       - preserve useful legacy standards in canonical provenance locations
       - normalize reusable starter structures into engineering-owned scaffolds or examples
@@ -30,5 +30,5 @@ focus_areas:
     repos:
       - refs/agent-harness-kit
     goals:
-      - keep runtime-only assets out of workspace-os and engineering-os-v1 unless explicitly referenced
+      - keep runtime-only assets out of workspace-os and delivery-foundry unless explicitly referenced
       - migrate harness-specific legacy packs toward agent-harness-kit when needed

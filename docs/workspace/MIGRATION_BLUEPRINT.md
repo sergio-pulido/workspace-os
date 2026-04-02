@@ -4,7 +4,7 @@
 
 Move from the current mixed `~/nekotori/dev` root into a clean 3-repo system:
 - `workspace-os`
-- `engineering-os-v1`
+- `delivery-foundry`
 - `agent-harness-kit`
 
 ## Status
@@ -14,8 +14,8 @@ The current workspace target layout uses direct consolidation plus archive paths
 
 Completed outcomes in the current workspace:
 - `migration-inbox/` retired from active workspace structure
-- useful standards content relocated into `engineering-os-v1`
-- useful starter structures relocated into `engineering-os-v1` or `agent-harness-kit`
+- useful standards content relocated into `delivery-foundry`
+- useful starter structures relocated into `delivery-foundry` or `agent-harness-kit`
 - reference-only upstream repos split into `external/`
 - workspace inventory formalized under `catalog/`
 
@@ -38,10 +38,10 @@ Completed outcomes in the current workspace:
 | `dev/GEMINI.md` | `workspace-os` | move/adapt |
 | `dev/ANTIGRAVITY.md` | `workspace-os` | move/adapt |
 | `dev/docs/reports/*` | `workspace-os/docs/reports/` | move |
-| `tools/agent-development-os/*` | `engineering-os-v1` | merge selectively |
-| `standards/it-os/*` | `engineering-os-v1` | merge selectively |
-| `standards/ci-templates/*` | `engineering-os-v1` | merge/selective relocate |
-| generic material from `templates/` | `engineering-os-v1` | evaluate and merge where truly canonical |
+| `tools/agent-development-os/*` | `delivery-foundry` | merge selectively |
+| `standards/it-os/*` | `delivery-foundry` | merge selectively |
+| `standards/ci-templates/*` | `delivery-foundry` | merge/selective relocate |
+| generic material from `templates/` | `delivery-foundry` | evaluate and merge where truly canonical |
 | runtime `.agents`, `.pi`, skills, prompts, adapters | `agent-harness-kit` | keep canonical |
 
 ## Phase plan
@@ -59,9 +59,9 @@ Completed outcomes in the current workspace:
 - keep old paths temporarily as references until the new root is validated
 
 ### Phase 3 — Consolidate standards
-- merge `agent-development-os` material into `engineering-os-v1`
-- merge valuable material from `standards/` into `engineering-os-v1`
-- reduce duplicates in `templates/` by moving canonical versions into `engineering-os-v1`
+- merge `agent-development-os` material into `delivery-foundry`
+- merge valuable material from `standards/` into `delivery-foundry`
+- reduce duplicates in `templates/` by moving canonical versions into `delivery-foundry`
 - mark old sources deprecated once absorbed
 
 ### Phase 4 — Normalize live repo placement
@@ -86,7 +86,7 @@ These should be reviewed and normalized into a single canonical location per rep
 
 ### Legacy standards sprawl
 `standards/`, `templates/`, and `tools/agent-development-os/` overlap conceptually.
-These should be folded into `engineering-os-v1` rather than kept as parallel authorities.
+These should be folded into `delivery-foundry` rather than kept as parallel authorities.
 
 ### Workspace reports location
 Top-level `dev/docs/` should become workspace-scoped content under `workspace-os/docs/`.
@@ -94,7 +94,7 @@ Top-level `dev/docs/` should become workspace-scoped content under `workspace-os
 ## Recommended execution order from here
 
 1. keep `catalog/` current as repos move or change role
-2. continue promoting `engineering-os-v1/docs/standards/legacy/*` into first-class canonical standards when warranted
-3. normalize legacy scaffold imports into official `engineering-os-v1` scaffolds or `scaffolds-next` assets
+2. continue promoting `delivery-foundry/docs/standards/legacy/*` into first-class canonical standards when warranted
+3. normalize legacy scaffold imports into official `delivery-foundry` scaffolds or `scaffolds-next` assets
 4. normalize stray repos into bucket folders
 5. retire remaining old parallel control files from the ad-hoc `dev/` root once no workflow depends on them

@@ -5,7 +5,7 @@
 Reduce the current ad-hoc `~/nekotori/dev` sprawl into a clear 3-repo system:
 
 1. `workspace-os` — workspace shell and shared ancestor context
-2. `engineering-os-v1` — canonical engineering standards, templates, scaffolds, and policies
+2. `delivery-foundry` — canonical delivery standards, templates, scaffolds, and policies
 3. `agent-harness-kit` — canonical executable agent runtime, skills, prompts, adapters, and integrations
 
 ## Current `dev/` observations
@@ -25,7 +25,7 @@ The current root mixes several concerns:
 - workspace `.code-workspace` files
 
 ### Historical canonical repo concerns in the old `dev/` root
-- `engineering-os-v1/`
+- `delivery-foundry/`
 - `tools/agent-harness-kit/`
 - `tools/agent-development-os/`
 - `standards/`
@@ -66,9 +66,9 @@ Does not own:
 - runtime agent canon
 - child repo contents
 
-### `engineering-os-v1`
+### `delivery-foundry`
 Owns:
-- engineering standards
+- delivery and engineering standards
 - development workflow standards
 - templates and scaffold blueprints
 - repo and workspace blueprint definitions
@@ -122,7 +122,7 @@ Actual child repo contents are ignored by this repository.
 ## Canonical references inside the workspace
 
 The workspace may expose local convenience links:
-- `refs/engineering-os-v1`
+- `refs/delivery-foundry`
 - `refs/agent-harness-kit`
 - `.agents`
 

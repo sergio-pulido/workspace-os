@@ -32,7 +32,7 @@ Once target is identified, read:
 
 ### Step 3 — Use canonical references correctly
 If you need general standards:
-- read `refs/engineering-os-v1` or the sibling `../engineering-os-v1`
+- read `refs/delivery-foundry` or the sibling `../delivery-foundry`
 
 If you need runtime agent behavior:
 - read `refs/agent-harness-kit` or the sibling `../tools/agent-harness-kit`

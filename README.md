@@ -18,7 +18,7 @@ Owns:
 - machine-readable workspace inventory in `catalog/` (`repos.yaml`, `owners.yaml`, `active.yaml`, `repo-commands.yaml`)
 - local helper scripts and bootstrap glue
 
-### 2. `engineering-os-v1`
+### 2. `delivery-foundry`
 Canonical source for:
 - engineering and development standards
 - policies
@@ -42,20 +42,20 @@ Canonical source for:
 - `oss/` is for open-source repos you may actively fork, patch, or contribute to.
 - `external/` is for upstream/reference clones that are usually **read-only unless a task explicitly requires changes**.
 - Bucket folders are tracked here, but their contents are gitignored by this repo.
-- Standards and templates should live in `engineering-os-v1`.
+- Standards and templates should live in `delivery-foundry`.
 - Runtime agent assets should live in `agent-harness-kit`.
 
 ## Reference resolution
 
 Preferred local references live directly in this workspace:
 
-- `refs/engineering-os-v1`
+- `refs/delivery-foundry`
 - `refs/agent-harness-kit`
 - `.agents`
 
 If those local references are missing, the bootstrap script can try to create them from sibling checkouts such as:
 
-- `../engineering-os-v1`
+- `../delivery-foundry`
 - `../tools/agent-harness-kit`
 
 ## Directory layout
@@ -108,7 +108,7 @@ make doctor
 
 This repo replaces the old ad-hoc `dev/` root control layer.
 
-- useful execution and standards material from `agent-development-os` should be folded into `engineering-os-v1`
+- useful execution and standards material from `agent-development-os` should be folded into `delivery-foundry`
 - harness-specific runtime material should stay in `agent-harness-kit`
 - cross-repo reports belong under `docs/reports/`
 - the temporary `migration-inbox/` phase is retired; unresolved legacy material should be consolidated into canonical repos or archived

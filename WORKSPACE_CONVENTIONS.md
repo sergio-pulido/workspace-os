@@ -75,6 +75,6 @@ That means:
 
 ## Canonical ownership
 
-- standards, templates, and scaffolds belong in `engineering-os-v1`
+- standards, templates, and scaffolds belong in `delivery-foundry`
 - agent runtime assets belong in `agent-harness-kit`
 - workspace-only glue, inventory, routing, and reports belong here

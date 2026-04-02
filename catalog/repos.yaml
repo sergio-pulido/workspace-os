@@ -42,14 +42,14 @@ workspace_repos:
     active_focus:
       - workspace-shell-cleanup
 
-  - path: refs/engineering-os-v1
-    repo_id: engineering-os-v1
+  - path: refs/delivery-foundry
+    repo_id: delivery-foundry
     kind: canonical-reference
     status: present
-    owner_ref: engineering-canon
-    commands_ref: engineering-os-v1
+    owner_ref: delivery-foundry
+    commands_ref: delivery-foundry
     active_focus:
-      - engineering-consolidation
+      - delivery-foundry-consolidation
 
   - path: refs/agent-harness-kit
     repo_id: agent-harness-kit

@@ -12,13 +12,13 @@ command_sets:
     bootstrap:
       - ./scripts/bootstrap-workspace.sh
 
-  engineering-os-v1:
-    repo: refs/engineering-os-v1
+  delivery-foundry:
+    repo: refs/delivery-foundry
     inspect:
-      - cd refs/engineering-os-v1 && find docs -maxdepth 2 -type d | sort
+      - cd refs/delivery-foundry && find docs -maxdepth 2 -type d | sort
     verify:
-      - cd refs/engineering-os-v1/scaffolds-next/generator && pnpm typecheck
-      - cd refs/engineering-os-v1/scaffolds-next && make verify
+      - cd refs/delivery-foundry/scaffolds-next/generator && pnpm typecheck
+      - cd refs/delivery-foundry/scaffolds-next && make verify
     notes:
       - Run the smallest relevant subset for standards/scaffold changes.
 

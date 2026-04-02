@@ -10,7 +10,7 @@ templates/
 
 # local convenience links
 .agents
-refs/engineering-os-v1
+refs/delivery-foundry
 refs/agent-harness-kit
 
 # bucket contents are intentionally not tracked by this workspace repo

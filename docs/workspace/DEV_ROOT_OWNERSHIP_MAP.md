@@ -6,7 +6,7 @@ This map translates the current `~/nekotori/dev` root into the new 3-repo model.
 
 | Current path | Future owner | Action |
 | --- | --- | --- |
-| `engineering-os-v1/` | `engineering-os-v1` | keep as canonical standards repo |
+| `delivery-foundry/` | `delivery-foundry` | keep as canonical standards repo |
 | `tools/agent-harness-kit/` | `agent-harness-kit` | keep as canonical harness repo |
 | `workspace-os/` | `workspace-os` | keep as canonical workspace shell repo |
 
@@ -37,11 +37,11 @@ This map translates the current `~/nekotori/dev` root into the new 3-repo model.
 
 | Current path | Future owner | Action |
 | --- | --- | --- |
-| `tools/agent-development-os/` | `engineering-os-v1` | merge selectively, then retire |
-| `standards/it-os/` | `engineering-os-v1` | merge selectively |
-| `standards/ci-templates/` | `engineering-os-v1` | relocate if still canonical |
-| `standards/best-practices/` | `engineering-os-v1` | mine for reusable standards, not as parallel truth |
-| `templates/` | `engineering-os-v1` | evaluate and merge truly reusable blueprints/templates |
+| `tools/agent-development-os/` | `delivery-foundry` | merge selectively, then retire |
+| `standards/it-os/` | `delivery-foundry` | merge selectively |
+| `standards/ci-templates/` | `delivery-foundry` | relocate if still canonical |
+| `standards/best-practices/` | `delivery-foundry` | mine for reusable standards, not as parallel truth |
+| `templates/` | `delivery-foundry` | evaluate and merge truly reusable blueprints/templates |
 
 ## Live workspace buckets
 
@@ -72,12 +72,12 @@ These remain part of the `workspace-os` structure, but their contents stay untra
 
 | Current path | Future owner | Action |
 | --- | --- | --- |
-| `.ai-workflow/` | split | move durable methodology into `engineering-os-v1`, move runtime outputs into `workspace-os/runs` or archive |
+| `.ai-workflow/` | split | move durable methodology into `delivery-foundry`, move runtime outputs into `workspace-os/runs` or archive |
 | `clients/` plus top-level product duplicates | `workspace-os` buckets | normalize all repos into exactly one bucketed home |
 
 ## Rule of thumb
 
-If it defines **how engineering should work**, it belongs in `engineering-os-v1`.
+If it defines **how delivery and engineering should work**, it belongs in `delivery-foundry`.
 
 If it defines **how agents actually run**, it belongs in `agent-harness-kit`.
 

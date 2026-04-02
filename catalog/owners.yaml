@@ -16,12 +16,12 @@ owners:
       - keep catalog metadata current
       - enforce shell-only ownership boundaries
 
-  - id: engineering-canon
+  - id: delivery-foundry
     kind: stewardship-role
-    display_name: Engineering Canon Stewardship
+    display_name: Delivery Foundry Stewardship
     primary_contact: nectios
     responsibilities:
-      - maintain engineering standards and templates in engineering-os-v1
+      - maintain delivery standards, templates, and scaffolds in delivery-foundry
       - absorb reusable standards and scaffold material from legacy sources
 
   - id: harness-canon
