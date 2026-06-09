@@ -6,6 +6,12 @@ This repository is the **workspace shell** you open in Cursor, Windsurf, VS Code
 
 It is **not** the canonical source of engineering standards or agent runtime logic.
 
+See also:
+- `PLAN.md` — workspace-shell objective, scope, and near-term plan
+- `TASKS.md` — current workspace-shell follow-up tasks
+- `WORKSPACE_AGENT_ROUTING.md` — routing rules for agents operating from the workspace root
+- `WORKSPACE_CONVENTIONS.md` — bucket taxonomy and ownership conventions
+
 ## The 3-repo model
 
 ### 1. `workspace-os` (this repo)
@@ -64,6 +70,8 @@ If those local references are missing, the bootstrap script can try to create th
 workspace-os/
   AGENTS.md
   README.md
+  PLAN.md
+  TASKS.md
   WORKSPACE_AGENT_ROUTING.md
   WORKSPACE_CONVENTIONS.md
   .codex/
@@ -88,7 +96,7 @@ workspace-os/
 Tracked here:
 - bucket folders themselves
 - bucket `README.md`, `.gitignore`, `.gitkeep`
-- workspace docs, prompts, scripts, root guidance
+- workspace docs, prompts, scripts, root guidance, and planning docs
 - `catalog/repos.yaml` and companion workspace inventory files (`owners.yaml`, `active.yaml`, `repo-commands.yaml`)
 
 Ignored here:

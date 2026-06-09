@@ -28,6 +28,8 @@ structure:
 doctor:
 	@test -f "$(ROOT_DIR)/AGENTS.md" || (echo "Missing AGENTS.md" && exit 1)
 	@test -f "$(ROOT_DIR)/README.md" || (echo "Missing README.md" && exit 1)
+	@test -f "$(ROOT_DIR)/PLAN.md" || (echo "Missing PLAN.md" && exit 1)
+	@test -f "$(ROOT_DIR)/TASKS.md" || (echo "Missing TASKS.md" && exit 1)
 	@test -f "$(ROOT_DIR)/WORKSPACE_AGENT_ROUTING.md" || (echo "Missing WORKSPACE_AGENT_ROUTING.md" && exit 1)
 	@test -f "$(ROOT_DIR)/WORKSPACE_CONVENTIONS.md" || (echo "Missing WORKSPACE_CONVENTIONS.md" && exit 1)
 	@test -f "$(ROOT_DIR)/SESSION_PROMPT.md" || (echo "Missing SESSION_PROMPT.md" && exit 1)
